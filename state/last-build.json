@@ -1,21 +1,21 @@
 {
- "version": "2026-12-14",
- "built": "2026-12-14T22:58:02.623Z",
+ "version": "2026-12-21",
+ "built": "2026-12-21T13:15:53.002Z",
  "files": [
   {
    "name": "plants.json.br",
    "records": 6804,
-   "bytes": 153020
+   "bytes": 152337
   },
   {
    "name": "plants-osm.json.br",
    "records": 59283,
-   "bytes": 669084
+   "bytes": 668915
   },
   {
    "name": "emissions.json.br",
-   "records": 5417,
-   "bytes": 225405
+   "records": 5428,
+   "bytes": 225980
   }
  ],
  "sources": [
@@ -41,12 +41,12 @@
    "id": "osm",
    "version": "2026-12-14",
    "records": 59283,
-   "stale": false
+   "stale": true
   },
   {
    "id": "okobaudat",
-   "version": "6382 datasets",
-   "records": 5417,
+   "version": "6393 datasets",
+   "records": 5428,
    "stale": false
   }
  ]
